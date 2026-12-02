@@ -1,0 +1,128 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #1e293b;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+#sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    background: #172033;
+    color: white;
+}
+
+.sidebar {
+    padding: 25px 15px;
+}
+
+.brand {
+    padding: 10px;
+    margin-bottom: 30px;
+}
+
+.brand h2 {
+    font-size: 25px;
+}
+
+.brand small {
+    color: #94a3b8;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-item {
+    padding: 13px;
+    color: #cbd5e1;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #334155;
+    color: white;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    height: 70px;
+    background: white;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.topbar span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+#page-content {
+    padding: 35px;
+}
+
+.welcome {
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    margin-bottom: 10px;
+}
+
+.welcome p,
+.card p {
+    color: #64748b;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    #sidebar {
+        width: 180px;
+    }
+
+    #page-content {
+        padding: 20px;
+    }
+
+    .topbar {
+        padding: 15px;
+    }
+}

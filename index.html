@@ -4,25 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My First App</title>
-
-    <link rel="stylesheet" href="style.css">
+    <title>ABDE Workspace</title>
+    <link rel="stylesheet" href="styles/main.css">
 </head>
 <body>
 
-    <div class="container">
+    <div class="app">
 
-        <h1>Hello World!</h1>
+        <aside id="sidebar"></aside>
 
-        <p>
-            Selamat datang di aplikasi pertama saya.
-            Dibuat menggunakan HTML dan CSS.
-        </p>
+        <main class="main-content">
+            <header class="topbar">
+                <h2>ABDE Workspace</h2>
+                <span>Personal Workspace</span>
+            </header>
 
-        <button>Get Started</button>
+            <section id="page-content"></section>
+        </main>
 
     </div>
+
+    <script src="scripts/navigation.js"></script>
+    <script src="scripts/app.js"></script>
 
 </body>
 </html>
